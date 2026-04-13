@@ -1,0 +1,105 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Perfil arriba a la derecha */
+.perfil {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    text-align: center;
+}
+
+/* Imagen */
+.perfil img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* hace la imagen circular */
+    object-fit: cover;
+    border: 3px solid #3498db;
+}
+
+/* Nombre */
+.perfil h2 {
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #34495e;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    border-left: 5px solid #3498db;
+    padding-left: 10px;
+}
+
+/* Párrafos */
+p {
+    margin-bottom: 15px;
+}
+
+/* Lista de proyectos */
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+ul li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #1d6fa5;
+}
+
+/* Secciones */
+section {
+    background: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 10px;
+}
+
+
